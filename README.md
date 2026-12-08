@@ -7,6 +7,7 @@ Copy and paste the following commands in your Termux or Linux terminal:
 ```bash
 rm -rf OFFLINE
 git clone https://github.com/Asad0787/OFFLINE
+cd OFFLINE
 python insta_offline.py
 ```
 
